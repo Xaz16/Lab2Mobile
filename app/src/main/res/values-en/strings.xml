@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="button_previous">Previous</string>
+    <string name="button_next">Next</string>
+
+    <string name="button_previous_desc">Go to previous artwork</string>
+    <string name="button_next_desc">Go to next artwork</string>
+
+    <string name="artwork1_title">Pool</string>
+    <string name="artwork1_artist">Ivan Ivanov</string>
+    <string name="artwork1_year">2025</string>
+    <string name="artwork1_description">A pool at a villa. Sevastopol, Russia</string>
+
+    <string name="artwork2_title">Starry Sky</string>
+    <string name="artwork2_artist">Pyotr Petrov</string>
+    <string name="artwork2_year">2025</string>
+    <string name="artwork2_description">Night sky with palm trees. Sochi, Russia</string>
+
+    <string name="artwork3_title">Corporate Buildings</string>
+    <string name="artwork3_artist">Shin Su</string>
+    <string name="artwork3_year">2025</string>
+    <string name="artwork3_description">High-rise buildings. Hong Kong, China</string>
+
+    <string name="artwork4_title">Beach</string>
+    <string name="artwork4_artist">Yemelyan Krivonosov</string>
+    <string name="artwork4_year">2025</string>
+    <string name="artwork4_description">Sandy beach. Argentina</string>
+
+    <string name="artwork5_title">Bridge</string>
+    <string name="artwork5_artist">Andrey Petrov</string>
+    <string name="artwork5_year">2025</string>
+    <string name="artwork5_description">Bridge between buildings. New York, USA</string>
+</resources>
